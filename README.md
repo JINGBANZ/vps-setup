@@ -1,20 +1,20 @@
 # VPS Setup
 
-Set up a Debian or Ubuntu VPS or a Mac mini for remote development with Codex and Claude Code. Both platforms use the same interactive installer.
+Set up your Debian or Ubuntu VPS or Mac mini for AI development.
 
 ## Features
 
 | Feature | Platforms | What setup provides |
 | --- | --- | --- |
-| AI coding | Both | Codex CLI and Claude Code |
-| Development tools | Both | Git, GitHub CLI, and optional Node.js via nvm and Bun |
-| Remote access | Both | Tailscale for private access and Mosh for unreliable connections |
-| Persistent sessions | Both | tmux and a `t task-name` shortcut to create or resume a session in `~/workspace` |
-| Web previews | Both, optional | [Publish static HTML over private Tailscale HTTPS](docs/preview-service.md), with a publishing skill for both agents |
+| AI coding | Linux, macOS | Codex CLI and Claude Code |
+| Development tools | Linux, macOS | Git, GitHub CLI, and optional Node.js via nvm and Bun |
+| Remote access | Linux, macOS | Tailscale for private access and Mosh for unreliable connections |
+| Persistent sessions | Linux, macOS | tmux and a `t task-name` shortcut to create or resume a session in `~/workspace` |
+| Web previews | Linux, macOS | Optional. [Publish static HTML over private Tailscale HTTPS](docs/preview-service.md), with a publishing skill for both agents |
 | Server security | Linux | UFW, Fail2ban, automatic security updates, and SSH password hardening when your account has an authorized key |
 | Tailscale SSH hardening | Linux | Disable forwarding through Tailscale's built-in SSH server |
 | Disk guard | Linux | Cap system logs and clean Docker build cache and dangling images when disk space runs low |
-| CI and database | Linux, optional | A self-hosted GitHub Actions runner or a local PostgreSQL service |
+| CI and database | Linux | Optional. A self-hosted GitHub Actions runner or a local PostgreSQL service |
 
 ## Quick start
 
